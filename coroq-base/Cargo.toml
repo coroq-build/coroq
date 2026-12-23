@@ -1,0 +1,23 @@
+# Copyright (C) 2026 the Coroq contributors.
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+[package]
+name = "coroq-base"
+description = "Coroq's common ground: where the player's files live, the logs, names kept out of reports, and the rule that no title data is written into the repository."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
+tracing-subscriber.workspace = true
+tracing.workspace = true
+
+[features]
+diagnostics = []
+
+[lints]
+workspace = true
